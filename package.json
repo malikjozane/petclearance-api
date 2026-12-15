@@ -1,0 +1,27 @@
+{
+  "name": "petclearance-api",
+  "version": "1.0.0",
+  "description": "Zero-dependency JavaScript/Node.js SDK and CLI for the PetClearance Global Pet Travel, Rabies Titer & Airline Biosecurity API (100+ countries, 22 airlines, 45 breeds).",
+  "type": "module",
+  "main": "./index.mjs",
+  "bin": {
+    "petclr": "./cli.mjs"
+  },
+  "keywords": [
+    "pet-travel",
+    "pet-relocation",
+    "animal-health-certificate",
+    "cdc-dog-import",
+    "rabies-titer",
+    "favn",
+    "defra",
+    "usda-aphis",
+    "iata-lar",
+    "openapi"
+  ],
+  "homepage": "https://www.petclr.com/developers",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
